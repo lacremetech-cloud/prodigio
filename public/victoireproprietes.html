@@ -127,26 +127,74 @@ footer a{color:var(--mist)}
 .lb .cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
 
 
-/* Fiches en clair : blanc, noir, or en accent seulement */
-.bien{background:#FFFFFF;color:#0A0A0B;font-weight:400;border-bottom:1px solid #E6E6E6;--ink-line:#E3E3E3;--mist:#5E5C58}
-.bien + .bien{border-top:0}
-.bien .num{color:#8A6F3E}.bien .num::after{background:#8A6F3E}
-.bien .where{color:#5E5C58}
-.bien .price b{color:#0A0A0B}
-.bien .keys b{color:#0A0A0B}
-.bien .desc{color:#2A2A2C}
-.bien .warn{border-left-color:#0A0A0B;color:#5E5C58}.bien .warn b{color:#0A0A0B;font-weight:500}
-.bien dd{color:#0A0A0B}
-.bien .btn-gold{background:#0A0A0B;color:#FFFFFF}.bien .btn-gold:hover{background:#8A6F3E}
-.bien .btn-line{border-color:#0A0A0B;color:#0A0A0B}.bien .btn-line:hover{border-color:#8A6F3E;color:#8A6F3E}
-.bien .gal .main,.bien .thumbs button{background:#F2F2F2}
-.bien .thumbs button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #0A0A0B}
-.bien:nth-of-type(2){background:#F7F7F7}
-.brand{background:#0A0A0B;border-bottom:0}
-.contact{background:#0A0A0B}
+/* ===== V3 : blocs francs, noir et blanc ===== */
+body{background:#FFFFFF;color:#111;font-weight:400;font-size:18px}
 .grain{display:none}
-.gal .main .count{color:#FFFFFF}
-.bien .num{font-size:1.5rem;font-weight:500}
+.brand{background:#0A0A0B;color:#fff;border-bottom:1px solid #1E1E21}
+.mbar a{color:#fff}.mbar a.main{color:#0A0A0B}
+
+/* Vue d'ensemble */
+.overview{background:#0A0A0B;color:#fff;padding:64px 0 88px}
+.overview h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.6vw,3.8rem);line-height:1.05;margin:0}
+.overview .sub{margin:14px 0 0;color:#B9B6B0;font-size:1.05rem}
+.ov{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.ov a{display:flex;flex-direction:column;background:#fff;color:#111;text-decoration:none;transition:transform .4s var(--ease),box-shadow .4s}
+.ov a:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ov .im{position:relative;aspect-ratio:4/3;overflow:hidden}
+.ov .im img{width:100%;height:100%;object-fit:cover}
+.ov .n{position:absolute;left:0;top:0;width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:#0A0A0B;color:var(--gold);font-family:var(--serif);font-size:2.4rem;line-height:1}
+.ov .tx{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.ov h3{font-family:var(--serif);font-weight:500;font-size:1.75rem;line-height:1.1;margin:0}
+.ov .pl{margin-top:8px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#666}
+.ov .kv{margin-top:16px;font-size:.98rem;color:#222}
+.ov .pr{margin-top:auto;padding-top:20px;display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid #0A0A0B;margin-top:22px}
+.ov .pr b{font-family:var(--serif);font-weight:500;font-size:2rem;line-height:1}
+.ov .pr span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+
+/* Bandeau de fiche */
+.bien{padding:88px 0 96px;border:0;background:#fff;color:#111;scroll-margin-top:0}
+.band{background:#0A0A0B;color:#fff;padding:48px 0 44px;margin-bottom:56px}
+.band .head{margin:0;align-items:center}
+.band .num{margin:0 0 14px;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-family:var(--sans)}
+.band .num::after{display:none}
+.band .num i{font-style:normal;font-family:var(--serif);font-size:3.4rem;letter-spacing:0;margin-right:18px;vertical-align:-10px}
+.band h2{color:#fff;font-size:clamp(2.2rem,4.2vw,3.6rem)}
+.band .where{color:#B9B6B0;margin-top:14px;font-size:.74rem;letter-spacing:.24em}
+.band .price b{color:#fff}
+.band .price span{color:#B9B6B0;font-size:.85rem}
+.band .top{display:inline-block;margin-top:16px;color:var(--gold);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.band .top:hover{color:#fff}
+
+/* Chiffres clés en cases */
+.keys{grid-template-columns:1fr 1fr;gap:10px;border:0}
+.keys div,.keys div:nth-child(odd),.keys div:nth-child(even){background:#F2F2F2;border:0;padding:22px 22px 20px}
+.keys b{color:#0A0A0B;font-size:2.4rem}
+.keys span{color:#555;font-size:.74rem;letter-spacing:.12em;margin-top:8px}
+.desc{color:#1A1A1A;font-size:1.04rem;line-height:1.7}
+.warn{background:#FFF8E8;border-left:3px solid var(--gold);padding:14px 18px;color:#333;font-size:.95rem}
+.warn b{color:#000;font-weight:500}
+.btn-gold{background:#0A0A0B;color:#fff}.btn-gold:hover{background:var(--gold);color:#0A0A0B}
+.bien .btn-line{border:1.5px solid #0A0A0B;color:#0A0A0B}.bien .btn-line:hover{background:#0A0A0B;color:#fff}
+.btn{font-size:.76rem;letter-spacing:.16em;font-weight:500}
+.gal .main,.thumbs button{background:#EEE}
+.gal .main .count{color:#fff}
+.thumbs button{opacity:.6}
+.thumbs button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #0A0A0B;opacity:1}
+
+/* Tableau complet */
+.detail{margin-top:64px;padding:0;border:0;grid-template-columns:1fr;gap:20px}
+.detail h3{font-size:2rem;padding-bottom:14px;border-bottom:2px solid #0A0A0B;display:flex;align-items:baseline;justify-content:space-between}
+.detail h3 small{margin:0;color:#666;font-size:.72rem;letter-spacing:.14em}
+dl{column-gap:32px}
+dl div{border:0;padding:13px 16px;grid-template-columns:10rem 1fr}
+dl div:nth-of-type(4n+1),dl div:nth-of-type(4n+2){background:#F4F4F4}
+dt{color:#555;font-size:.74rem;letter-spacing:.12em;padding-top:3px}
+dd{color:#0A0A0B;font-size:1rem}
+.fine{color:#666;font-size:.82rem}
+
+.contact{background:#0A0A0B;color:#fff}
+footer{background:#0A0A0B;color:#8A8780;border-top:1px solid #1E1E21}
+footer a{color:#B9B6B0}
 
 @media (max-width:1060px){
   .wrap{padding:0 32px}
@@ -183,6 +231,22 @@ footer a{color:var(--mist)}
   .mbar a{flex:1;text-align:center;text-decoration:none;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;padding:14px 4px;border:1px solid rgba(243,239,232,.3)}
   .mbar a.main{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 }
+@media (max-width:1060px){.ov{grid-template-columns:1fr 1fr 1fr;gap:14px}.ov .tx{padding:18px}.ov h3{font-size:1.4rem}.ov .pr b{font-size:1.6rem}}
+@media (max-width:820px){.ov{grid-template-columns:1fr}}
+@media (max-width:720px){
+  .overview{padding:40px 0 56px}.ov{margin-top:28px;gap:16px}
+  .ov a{display:grid;grid-template-columns:120px 1fr}.ov .im{aspect-ratio:auto;min-height:100%}
+  .ov .n{width:40px;height:40px;font-size:1.6rem}
+  .ov .tx{padding:14px 16px}.ov h3{font-size:1.2rem}.ov .pl{font-size:.66rem}.ov .kv{font-size:.85rem;margin-top:8px}
+  .ov .pr{padding-top:10px;margin-top:12px}.ov .pr b{font-size:1.35rem}.ov .pr span{font-size:.6rem}
+  .band{padding:32px 0;margin-bottom:28px}.band .num i{font-size:2.6rem}
+  .keys b{font-size:1.9rem}.keys div,.keys div:nth-child(odd),.keys div:nth-child(even){padding:16px}
+  dl div{grid-template-columns:7.5rem 1fr;padding:12px}
+  dl div:nth-of-type(4n+1),dl div:nth-of-type(4n+2){background:none}
+  dl div:nth-of-type(odd){background:#F4F4F4}
+  .bien{padding:40px 0 64px}
+  .ov .pr span{display:none}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -193,27 +257,49 @@ footer a{color:var(--mist)}
   <div class="wrap">
     <div class="mark"><span class="p">PRODIGIO</span><span class="x">×</span><img src="/victoireproprietes/img/logo-victoire-creme.png" alt="Victoire Propriétés"></div>
     <nav class="jump up" aria-label="Les trois biens">
-      <a href="#residence"><b>01</b>Vue mer</a>
-      <a href="#port"><b>02</b>Le port</a>
-      <a href="#carnoux"><b>03</b>Carnoux</a>
+      <a href="#residence"><b>1</b>Vue mer</a>
+      <a href="#port"><b>2</b>Le port</a>
+      <a href="#carnoux"><b>3</b>Carnoux</a>
     </nav>
   </div>
 </header>
+
+<section class="overview" id="ensemble">
+  <div class="wrap">
+    <h1>Trois biens à Cassis et Carnoux</h1>
+    <p class="sub">Cliquez sur un bien pour ouvrir sa fiche complète : photos, surfaces, charges, DPE.</p>
+    <div class="ov">
+      <a href="#residence">
+        <div class="im"><img src="/victoireproprietes/img/res-terrasse-vue.jpg" alt="Terrasse vue mer de l’appartement en résidence"><span class="n">1</span></div>
+        <div class="tx"><h3>Appartement vue mer, résidence avec piscine</h3><div class="pl">Cassis centre</div><div class="kv">T4 · 91 m² · 3 chambres · terrasse 25 m²</div><div class="pr"><b>950 000 €</b><span>Voir la fiche →</span></div></div>
+      </a>
+      <a href="#port">
+        <div class="im"><img src="/victoireproprietes/img/port-vue-fenetre.jpg" alt="Vue sur le port depuis l’appartement"><span class="n">2</span></div>
+        <div class="tx"><h3>Dernier étage, directement sur le port</h3><div class="pl">Cassis port</div><div class="kv">T3/4 · 64,5 m² · 2 chambres · plein sud</div><div class="pr"><b>560 000 €</b><span>Voir la fiche →</span></div></div>
+      </a>
+      <a href="#carnoux">
+        <div class="im"><img src="/victoireproprietes/img/car-jardin-piscine.jpg" alt="Jardin de la maison à Carnoux"><span class="n">3</span></div>
+        <div class="tx"><h3>Maison avec jardin, aux portes de Cassis</h3><div class="pl">Carnoux-en-Provence</div><div class="kv">Maison · 103 m² · terrain 580 m² · sous-sol 60 m²</div><div class="pr"><b>599 000 €</b><span>Voir la fiche →</span></div></div>
+      </a>
+    </div>
+  </div>
+</section>
 
 <main>
 
 <!-- ============ 01 ============ -->
 <article class="bien" id="residence" data-bien="l’appartement vue mer avec piscine (réf. 361)">
-  <div class="wrap">
+  <div class="band"><div class="wrap">
     <div class="head">
       <div>
-        <div class="num">01</div>
+        <div class="num"><i>1</i>Bien 1 sur 3</div>
         <h2>Appartement vue mer,<br>résidence avec piscine</h2>
         <div class="where up">Cassis centre · 400 m du port · Réf. 361</div>
       </div>
-      <div class="price"><b>950 000 €</b><span>Honoraires inclus : 4 % TTC à la charge de l’acquéreur, soit 913 462 € hors honoraires</span></div>
+      <div class="price"><b>950 000 €</b><span>Honoraires inclus : 4 % TTC à la charge de l’acquéreur, soit 913 462 € hors honoraires</span><a class="top" href="#ensemble">↑ Les 3 biens</a></div>
     </div>
-
+  </div></div>
+  <div class="wrap">
     <div class="grid">
       <div class="gal" data-gal="residence"></div>
       <div>
@@ -258,16 +344,17 @@ footer a{color:var(--mist)}
 
 <!-- ============ 02 ============ -->
 <article class="bien" id="port" data-bien="l’appartement sur le port (réf. 391)">
-  <div class="wrap">
+  <div class="band"><div class="wrap">
     <div class="head">
       <div>
-        <div class="num">02</div>
+        <div class="num"><i>2</i>Bien 2 sur 3</div>
         <h2>Dernier étage,<br>directement sur le port</h2>
         <div class="where up">Cassis · Port · Réf. 391</div>
       </div>
-      <div class="price"><b>560 000 €</b><span>Honoraires à la charge du vendeur</span></div>
+      <div class="price"><b>560 000 €</b><span>Honoraires à la charge du vendeur</span><a class="top" href="#ensemble">↑ Les 3 biens</a></div>
     </div>
-
+  </div></div>
+  <div class="wrap">
     <div class="grid">
       <div class="gal" data-gal="port"></div>
       <div>
@@ -312,16 +399,17 @@ footer a{color:var(--mist)}
 
 <!-- ============ 03 ============ -->
 <article class="bien" id="carnoux" data-bien="la maison de Carnoux-en-Provence (réf. 389)">
-  <div class="wrap">
+  <div class="band"><div class="wrap">
     <div class="head">
       <div>
-        <div class="num">03</div>
+        <div class="num"><i>3</i>Bien 3 sur 3</div>
         <h2>Maison avec jardin,<br>aux portes de Cassis</h2>
         <div class="where up">Carnoux-en-Provence · Réf. 389</div>
       </div>
-      <div class="price"><b>599 000 €</b><span>Honoraires à la charge du vendeur</span></div>
+      <div class="price"><b>599 000 €</b><span>Honoraires à la charge du vendeur</span><a class="top" href="#ensemble">↑ Les 3 biens</a></div>
     </div>
-
+  </div></div>
+  <div class="wrap">
     <div class="grid">
       <div class="gal" data-gal="carnoux"></div>
       <div>
