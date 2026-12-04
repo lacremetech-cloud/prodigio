@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sélection Cassis | PRODIGIO × Victoire Propriétés</title>
+<meta name="description" content="Trois biens à Cassis et Carnoux-en-Provence, de 560 000 € à 950 000 €, sélectionnés par PRODIGIO avec Victoire Propriétés.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://www.prodigio.fr/victoireproprietes">
+<meta property="og:title" content="Sélection Cassis | PRODIGIO × Victoire Propriétés">
+<meta property="og:description" content="Trois biens choisis pour vous, de 560 000 € à 950 000 €.">
+<meta property="og:image" content="https://www.prodigio.fr/victoireproprietes/img/res-terrasse-vue.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A0A0B; --ink-2:#26262A; --muted:#6E6B66; --line:#E2DBCF;
+  --cream:#F3EFE8; --paper:#FAF8F4; --gold:#C9AE7C; --bronze:#8A6F3E;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Jost',system-ui,-apple-system,sans-serif;
+  --wrap:1160px; --navy:#101F38; --vcream:#F7E8C9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--bronze)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.005em}
+em{font-style:italic}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:rgba(250,248,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brands{display:flex;align-items:center;gap:14px;font-family:var(--serif);font-size:20px;letter-spacing:.18em;white-space:nowrap}
+.brands .x{color:var(--gold);font-size:16px;letter-spacing:0}
+.vlogo{height:30px;width:auto}
+.top nav{display:flex;gap:26px;font-size:13px;letter-spacing:.08em}
+.top nav a{text-decoration:none;color:var(--ink-2)}
+.top nav a:hover{color:var(--bronze)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.btn.sm{padding:10px 18px;font-size:12px}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,6vw,76px);margin:18px 0 24px}
+.hero h1 em{color:var(--bronze)}
+.hero p.lead{font-size:19px;color:var(--ink-2);max-width:520px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero figure{position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero figure figcaption{position:absolute;left:-28px;bottom:28px;background:var(--paper);padding:18px 22px;font-size:13px;letter-spacing:.06em;border:1px solid var(--line)}
+.hero figure figcaption b{display:block;font-family:var(--serif);font-size:28px;font-weight:400;letter-spacing:0}
+
+/* sommaire */
+.index{padding:40px 0 24px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{text-decoration:none;background:#fff;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(10,10,11,.35)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card .c{padding:20px 22px 24px}
+.card .n{font-family:var(--serif);color:var(--gold);font-size:18px}
+.card h3{font-size:26px;margin:4px 0 6px}
+.card .meta{font-size:14px;color:var(--muted)}
+.card .price{font-family:var(--serif);font-size:24px;margin-top:12px}
+
+/* bien */
+.bien{padding:96px 0 40px;scroll-margin-top:60px}
+.bien + .bien{border-top:1px solid var(--line)}
+.bien-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:36px}
+.bien-head .num{font-family:var(--serif);font-size:20px;color:var(--gold)}
+.bien-head h2{font-size:clamp(36px,4.6vw,58px);margin-top:10px}
+.bien-head .loc{margin-top:10px;color:var(--muted);font-size:15px;letter-spacing:.04em}
+.bien-head .price{text-align:right}
+.bien-head .price b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1}
+.bien-head .price span{font-size:13px;color:var(--muted)}
+
+.mosaic{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:min(62vw,560px)}
+.mosaic button{position:relative;border:0;padding:0;cursor:zoom-in;overflow:hidden;background:var(--cream)}
+.mosaic button:first-child{grid-row:1/3}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mosaic button:hover img{transform:scale(1.03)}
+.mosaic .more{position:absolute;right:14px;bottom:14px;background:rgba(10,10,11,.78);color:var(--cream);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;font-family:var(--sans)}
+
+.facts{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin:40px 0 48px}
+.facts div{padding:18px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}
+.facts span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+.body{display:grid;grid-template-columns:1.25fr .75fr;gap:64px}
+.body .txt h3{font-size:30px;margin-bottom:16px}
+.body .txt p{margin-bottom:16px;color:var(--ink-2)}
+.plus{list-style:none;margin:26px 0 8px}
+.plus li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+.plus li::before{content:"";position:absolute;left:0;top:23px;width:14px;height:1px;background:var(--gold)}
+.note{margin-top:18px;padding:16px 18px;background:var(--cream);font-size:15px;color:var(--ink-2)}
+.side{align-self:start;position:sticky;top:92px}
+.panel{background:#fff;border:1px solid var(--line);padding:26px}
+.panel h4{font-family:var(--serif);font-weight:400;font-size:24px;margin-bottom:14px}
+.panel dl{display:grid;grid-template-columns:1fr auto;gap:9px 16px;font-size:14px}
+.panel dt{color:var(--muted)}
+.panel dd{text-align:right}
+.dpe{display:flex;gap:10px;margin:18px 0 6px}
+.dpe div{flex:1;border:1px solid var(--line);padding:10px 12px;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.dpe b{display:inline-grid;place-items:center;width:30px;height:30px;color:#fff;font-weight:500;font-size:16px;margin-right:8px;vertical-align:middle}
+.e-A{background:#009C6D}.e-B{background:#52B153}.e-C{background:#78BD76}.e-D{background:#F4E70F;color:#111!important}.e-E{background:#F0B40F}.e-F{background:#EB8235}.e-G{background:#D7221F}
+.g-A{background:#A4DBF8;color:#111!important}.g-B{background:#8CB4D3}.g-C{background:#7792B1}.g-D{background:#606F8F}
+.small{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}
+.panel .btn{width:100%;margin-top:20px}
+
+/* contact */
+.contact{background:var(--navy);color:var(--cream);padding:96px 0;margin-top:72px}
+.contact .grid{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.contact img{width:220px;height:220px;object-fit:cover;filter:grayscale(.15)}
+.contact .eyebrow{color:var(--vcream)}
+.contact .clogo{height:34px;width:auto;margin-bottom:26px}
+.contact h2{font-size:clamp(36px,4.4vw,54px);margin:12px 0 10px}
+.contact p{color:#CFC9BE;max-width:560px}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.contact .btn{background:var(--vcream);color:var(--navy);border-color:var(--vcream)}
+.contact .btn:hover{background:transparent;color:var(--cream)}
+.contact .btn.ghost{background:transparent;color:var(--cream)}
+.contact .btn.ghost:hover{background:var(--cream);color:var(--ink)}
+.contact .who{margin-top:22px;font-size:14px;color:#A9A6A0;letter-spacing:.04em}
+
+footer{padding:48px 0 110px;font-size:12px;color:var(--muted);line-height:1.6}
+footer .brands{font-size:16px;margin-bottom:18px;color:var(--ink)}
+footer p{margin-bottom:10px;max-width:960px}
+
+/* barre mobile */
+.mbar{display:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(10,10,11,.95);z-index:100;display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain}
+.lb .cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#CFC9BE;font-size:13px;letter-spacing:.08em}
+.lb button{position:absolute;background:none;border:0;color:var(--cream);font-size:34px;cursor:pointer;padding:16px;font-family:var(--serif)}
+.lb .x{top:10px;right:16px}.lb .p{left:8px;top:50%;transform:translateY(-50%)}.lb .n{right:8px;top:50%;transform:translateY(-50%)}
+
+@media (max-width:960px){
+  .top nav{display:none}
+  .hero .grid,.body,.contact .grid{grid-template-columns:1fr}
+  .hero{padding-top:40px}
+  .hero figure figcaption{left:12px;bottom:12px}
+  .cards{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .facts div:nth-child(3){border-right:0}
+  .facts div:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .side{position:static}
+  .body{gap:36px}
+  .contact img{width:140px;height:140px}
+}
+@media (max-width:640px){
+  .vlogo{height:22px}
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .brands{font-size:15px;gap:9px;letter-spacing:.14em}
+  .top .btn{display:none}
+  .bien{padding-top:64px}
+  .bien-head{grid-template-columns:1fr}
+  .bien-head .price{text-align:left}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;height:auto}
+  .mosaic button:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:4/3}
+  .mosaic button{aspect-ratio:1}
+  .facts b{font-size:24px}
+  .facts div{padding:14px 10px}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navy);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{flex:1;text-align:center;color:var(--cream);text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:12px 4px;border:1px solid #3A3A3F}
+  .mbar a.main{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brands">PRODIGIO <span class="x">×</span> <img class="vlogo" src="/victoireproprietes/img/logo-victoire-nuit.png" alt="Victoire Propriétés"></div>
+    <nav>
+      <a href="#residence">Résidence vue mer</a>
+      <a href="#port">Sur le port</a>
+      <a href="#carnoux">Maison à Carnoux</a>
+    </nav>
+    <a class="btn sm" href="#contact">Contacter Guillaume</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Sélection privée · Cassis</div>
+      <h1>Cassis, <em>autrement</em>.<br>Trois adresses choisies pour vous.</h1>
+      <p class="lead">Vous avez découvert nos villas de Cassis. Pour un projet entre 500 000 € et 1 million, nous avons sélectionné avec notre partenaire Victoire Propriétés, agence installée sur le port, trois biens qui gardent l’essentiel : la mer, la lumière et la vie à pied.</p>
+      <div class="ctas">
+        <a class="btn" href="#residence">Découvrir les biens</a>
+        <a class="btn ghost" href="#contact">Parler à Guillaume</a>
+      </div>
+    </div>
+    <figure>
+      <img src="/victoireproprietes/img/port-vue-fenetre.jpg" alt="Vue sur le port de Cassis et le château depuis la fenêtre de l’appartement">
+      <figcaption>De <b>560 000 €</b> à 950 000 €</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="index">
+  <div class="wrap cards">
+    <a class="card" href="#residence">
+      <img loading="lazy" src="/victoireproprietes/img/res-terrasse-vue.jpg" alt="Terrasse avec vue mer de l’appartement en résidence">
+      <div class="c"><div class="n">01</div><h3>Vue mer &amp; piscine</h3><div class="meta">Cassis centre · T4 · 91 m² · terrasse 25 m²</div><div class="price">950 000 €</div></div>
+    </a>
+    <a class="card" href="#port">
+      <img loading="lazy" src="/victoireproprietes/img/port-port.jpg" alt="Le port de Cassis et le Cap Canaille">
+      <div class="c"><div class="n">02</div><h3>Sur le port</h3><div class="meta">Cassis port · T3/4 · 64,5 m² · dernier étage</div><div class="price">560 000 €</div></div>
+    </a>
+    <a class="card" href="#carnoux">
+      <img loading="lazy" src="/victoireproprietes/img/car-vue-aerienne.jpg" alt="Vue aérienne de la maison et de son jardin à Carnoux">
+      <div class="c"><div class="n">03</div><h3>Maison &amp; jardin</h3><div class="meta">Carnoux-en-Provence · 5 pièces · terrain 580 m²</div><div class="price">599 000 €</div></div>
+    </a>
+  </div>
+</section>
+
+<!-- ============ 01 RÉSIDENCE ============ -->
+<article class="bien" id="residence">
+  <div class="wrap">
+    <div class="bien-head">
+      <div>
+        <div class="num">01</div>
+        <h2>Vue mer et Cap Canaille,<br><em>piscine en résidence</em></h2>
+        <div class="loc">Cassis centre · à 400 m du port · Réf. 361</div>
+      </div>
+      <div class="price"><b>950 000 €</b><span>Honoraires inclus, 4 % TTC à la charge de l’acquéreur</span></div>
+    </div>
+
+    <div class="mosaic" data-gal="residence">
+      <button data-i="0"><img loading="lazy" src="/victoireproprietes/img/res-terrasse-vue.jpg" alt="Terrasse couverte face à la mer"></button>
+      <button data-i="2"><img loading="lazy" src="/victoireproprietes/img/res-vue-cap-canaille.jpg" alt="Vue sur le Cap Canaille"></button>
+      <button data-i="4"><img loading="lazy" src="/victoireproprietes/img/res-piscine.jpg" alt="Piscine de la résidence"><span class="more">Voir les 10 photos</span></button>
+    </div>
+
+    <div class="facts">
+      <div><b>91 m²</b><span>Loi Carrez</span></div>
+      <div><b>25 m²</b><span>Terrasse</span></div>
+      <div><b>3</b><span>Chambres</span></div>
+      <div><b>27 m²</b><span>Séjour</span></div>
+      <div><b>Piscine</b><span>Résidence</span></div>
+      <div><b>Garage</b><span>+ place + cave</span></div>
+    </div>
+
+    <div class="body">
+      <div class="txt">
+        <h3>Le rare, à Cassis : la mer devant, la piscine en bas, le port à pied.</h3>
+        <p>Au deuxième étage d’une résidence de grand standing sécurisée, avec ascenseur et piscine, cet appartement traversant ouvre son séjour de 27 m² sur une grande terrasse de 25 m². Exposée sud-ouest, elle regarde la mer, le château et le Cap Canaille.</p>
+        <p>Trois chambres de 10, 12 et 13 m², une cuisine indépendante aménagée et équipée, une salle de bains et un WC séparé. Une loggia de 6,4 m² reste à aménager. Le garage, une place de stationnement extérieure et une cave de 4 m² sont inclus dans le prix.</p>
+        <p>Port, plage et centre-ville se rejoignent à pied. Une résidence avec piscine à 400 mètres du port, c’est une configuration que l’on croise très peu à Cassis.</p>
+        <ul class="plus">
+          <li>Vue mer, château et Cap Canaille depuis la terrasse</li>
+          <li>Résidence sécurisée avec piscine, ascenseur et portail motorisé</li>
+          <li>Garage, stationnement extérieur et cave inclus</li>
+          <li>Appartement traversant, exposé sud-ouest</li>
+        </ul>
+        <div class="note"><b>À prévoir :</b> un rafraîchissement intérieur, avec modernisation des menuiseries aluminium en simple vitrage. Le chauffage est individuel au gaz. Les parties communes sont bien entretenues. C’est l’occasion de créer un intérieur à votre goût.</div>
+      </div>
+      <aside class="side">
+        <div class="panel">
+          <h4>En détail</h4>
+          <dl>
+            <dt>Surface habitable</dt><dd>91,10 m² (98 m² au sol)</dd>
+            <dt>Étage</dt><dd>2e sur 4, ascenseur</dd>
+            <dt>Construction</dt><dd>1973, grand standing</dd>
+            <dt>Chauffage</dt><dd>Gaz individuel</dd>
+            <dt>Copropriété</dt><dd>45 lots, sans procédure</dd>
+            <dt>Charges</dt><dd>env. 3 400 €/an</dd>
+            <dt>Taxe foncière</dt><dd>900 €/an</dd>
+            <dt>Disponibilité</dt><dd>Libre</dd>
+          </dl>
+          <div class="dpe">
+            <div><b class="e-D">D</b>Énergie<br>174 kWh/m².an</div>
+            <div><b class="g-D">D</b>Climat<br>35 kg CO₂/m².an</div>
+          </div>
+          <p class="small">Prix hors honoraires 913 462 €. Dépenses annuelles d’énergie estimées entre 1 582 € et 2 142 € (prix 2021, 2022 et 2023, abonnements compris). DPE réalisé le 09/10/2025.</p>
+          <a class="btn" href="#contact" data-bien="l’appartement vue mer avec piscine (réf. 361)">Organiser une visite</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- ============ 02 PORT ============ -->
+<article class="bien" id="port">
+  <div class="wrap">
+    <div class="bien-head">
+      <div>
+        <div class="num">02</div>
+        <h2>Dernier étage,<br><em>les bateaux sous les fenêtres</em></h2>
+        <div class="loc">Cassis · directement sur le port · Réf. 391</div>
+      </div>
+      <div class="price"><b>560 000 €</b><span>Honoraires à la charge du vendeur</span></div>
+    </div>
+
+    <div class="mosaic" data-gal="port">
+      <button data-i="0"><img loading="lazy" src="/victoireproprietes/img/port-vue-fenetre.jpg" alt="Vue sur le port et le château depuis l’appartement"></button>
+      <button data-i="2"><img loading="lazy" src="/victoireproprietes/img/port-sejour.jpg" alt="Séjour lumineux avec vue mer"></button>
+      <button data-i="4"><img loading="lazy" src="/victoireproprietes/img/port-cuisine.jpg" alt="Cuisine aménagée ouverte"><span class="more">Voir les 9 photos</span></button>
+    </div>
+
+    <div class="facts">
+      <div><b>64,5 m²</b><span>Habitables</span></div>
+      <div><b>77 m²</b><span>Au sol</span></div>
+      <div><b>32 m²</b><span>Séjour</span></div>
+      <div><b>2</b><span>Chambres</span></div>
+      <div><b>Sud</b><span>Exposition</span></div>
+      <div><b>Mer</b><span>Vue</span></div>
+    </div>
+
+    <div class="body">
+      <div class="txt">
+        <h3>Vivre Cassis depuis le port, à pied, toute l’année.</h3>
+        <p>Au premier et dernier étage d’un petit immeuble ancien, directement sur le port, cet appartement de 64,50 m² habitables (77 m² au sol) s’organise autour d’un séjour de 32 m² tourné vers la mer, plein sud.</p>
+        <p>Une cuisine aménagée, deux chambres, une salle d’eau et un WC complètent l’ensemble. L’intérieur est en bon état, les parties communes aussi.</p>
+        <p>Commerces, restaurants et animation du port sont au pied de l’immeuble. Une adresse à vivre à l’année, ou un pied-à-terre où l’on n’a plus besoin de voiture.</p>
+        <ul class="plus">
+          <li>Vue mer spectaculaire, exposition sud</li>
+          <li>Dernier étage, sans voisin au-dessus</li>
+          <li>Petite copropriété de 8 lots, dont 3 logements</li>
+          <li>Bon DPE pour l’ancien : classe C</li>
+        </ul>
+        <div class="note"><b>Bon à savoir :</b> l’immeuble n’a pas d’ascenseur. Le chauffage et l’eau chaude sont électriques.</div>
+      </div>
+      <aside class="side">
+        <div class="panel">
+          <h4>En détail</h4>
+          <dl>
+            <dt>Type</dt><dd>T3/4, 4 pièces</dd>
+            <dt>Étage</dt><dd>1er et dernier</dd>
+            <dt>Immeuble</dt><dd>Ancien, sans ascenseur</dd>
+            <dt>État</dt><dd>Bon état</dd>
+            <dt>Chauffage</dt><dd>Électrique</dd>
+            <dt>Menuiseries</dt><dd>PVC double vitrage</dd>
+            <dt>Copropriété</dt><dd>8 lots, sans procédure</dd>
+            <dt>Disponibilité</dt><dd>Libre</dd>
+          </dl>
+          <div class="dpe">
+            <div><b class="e-C">C</b>Énergie<br>166 kWh/m².an</div>
+            <div><b class="g-B">B</b>Climat<br>6 kg CO₂/m².an</div>
+          </div>
+          <p class="small">Honoraires de 28 000 € TTC (5 %) à la charge du vendeur. Dépenses annuelles d’énergie estimées entre 1 020 € et 1 440 € (prix 2021, 2022 et 2023, abonnements compris).</p>
+          <a class="btn" href="#contact" data-bien="l’appartement sur le port (réf. 391)">Organiser une visite</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- ============ 03 CARNOUX ============ -->
+<article class="bien" id="carnoux">
+  <div class="wrap">
+    <div class="bien-head">
+      <div>
+        <div class="num">03</div>
+        <h2>Une maison, un jardin,<br><em>aux portes de Cassis</em></h2>
+        <div class="loc">Carnoux-en-Provence, commune voisine de Cassis · Réf. 389</div>
+      </div>
+      <div class="price"><b>599 000 €</b><span>Honoraires à la charge du vendeur</span></div>
+    </div>
+
+    <div class="mosaic" data-gal="carnoux">
+      <button data-i="0"><img loading="lazy" src="/victoireproprietes/img/car-jardin-piscine.jpg" alt="Jardin arboré et piscine"></button>
+      <button data-i="2"><img loading="lazy" src="/victoireproprietes/img/car-sejour.jpg" alt="Pièce de vie ouverte sur la terrasse"></button>
+      <button data-i="6"><img loading="lazy" src="/victoireproprietes/img/car-terrasse.jpg" alt="Terrasse couverte"><span class="more">Voir les 10 photos</span></button>
+    </div>
+
+    <div class="facts">
+      <div><b>103 m²</b><span>Habitables</span></div>
+      <div><b>580 m²</b><span>Terrain arboré</span></div>
+      <div><b>3 + 1</b><span>Chambres</span></div>
+      <div><b>60 m²</b><span>Sous-sol</span></div>
+      <div><b>30 m²</b><span>Terrasse</span></div>
+      <div><b>Garage</b><span>+ place</span></div>
+    </div>
+
+    <div class="body">
+      <div class="txt">
+        <h3>La maison individuelle avec jardin, à ce prix, près de Cassis.</h3>
+        <p>Dans un quartier résidentiel calme, cette maison indépendante de 1983 est posée sur un terrain arboré de 580 m², préservé des vis-à-vis. À l’étage, la pièce de vie chauffée par un poêle à pellets s’ouvre de plain-pied sur la terrasse et la vue dégagée.</p>
+        <p>Trois chambres, dont une suite parentale avec douche et WC, une cuisine indépendante aménagée et équipée, une salle de bains avec WC et un WC indépendant. La maison est traversante et sa toiture isolée.</p>
+        <p>Au sous-sol, 60 m² de plus : un garage de 28 m² et une pièce de 16 m² avec salle d’eau et WC, qui fera une quatrième chambre, un bureau ou un studio indépendant. Une réserve de surface que l’on trouve rarement à ce niveau de prix.</p>
+        <ul class="plus">
+          <li>Terrain arboré de 580 m², sans vis-à-vis</li>
+          <li>Plusieurs terrasses dont une de 30 m², barbecue et piscine hors sol</li>
+          <li>Pièce indépendante au sous-sol avec salle d’eau et WC</li>
+          <li>Maison hors copropriété, proche d’une école privée</li>
+        </ul>
+      </div>
+      <aside class="side">
+        <div class="panel">
+          <h4>En détail</h4>
+          <dl>
+            <dt>Type</dt><dd>Maison individuelle, 5 pièces</dd>
+            <dt>Niveaux</dt><dd>2 + sous-sol</dd>
+            <dt>Construction</dt><dd>1983, bon état</dd>
+            <dt>Chauffage</dt><dd>Poêle à granulés</dd>
+            <dt>Menuiseries</dt><dd>PVC double vitrage</dd>
+            <dt>Assainissement</dt><dd>Tout-à-l’égout conforme</dd>
+            <dt>Taxe foncière</dt><dd>1 489 €/an</dd>
+            <dt>Disponibilité</dt><dd>Libre</dd>
+          </dl>
+          <div class="dpe">
+            <div><b class="e-C">C</b>Énergie<br>143 kWh/m².an</div>
+            <div><b class="g-A">A</b>Climat<br>5 kg CO₂/m².an</div>
+          </div>
+          <p class="small">Dépenses annuelles d’énergie estimées entre 1 370 € et 1 900 € (prix 2021, 2022 et 2023, abonnements compris). Honoraires de 28 524 € TTC à la charge du vendeur. Diagnostics réalisés en septembre 2026. Fibre optique, portail motorisé.</p>
+          <a class="btn" href="#contact" data-bien="la maison de Carnoux-en-Provence (réf. 389)">Organiser une visite</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <img loading="lazy" src="/victoireproprietes/img/guillaume.jpg" alt="Guillaume Duvivier, co-gérant de Victoire Propriétés">
+    <div>
+      <img class="clogo" src="/victoireproprietes/img/logo-victoire-creme.png" alt="Victoire Propriétés">
+      <div class="eyebrow">Votre interlocuteur</div>
+      <h2>Guillaume Duvivier</h2>
+      <p>Co-gérant de Victoire Propriétés, agence installée place Baragnon, sur le port de Cassis. Il vous répond directement, organise les visites et vous accompagne jusqu’à la signature.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:+33662374339">Appeler · 06 62 37 43 39</a>
+        <a class="btn ghost" id="wa" href="https://wa.me/33662374339" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn ghost" id="mail" href="mailto:g.duvivier@victoireproprietes.com">Écrire un email</a>
+      </div>
+      <div class="who" id="who">Précisez simplement le bien qui vous intéresse : il vous rappelle rapidement.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brands">PRODIGIO <span class="x">×</span> <img class="vlogo" src="/victoireproprietes/img/logo-victoire-nuit.png" alt="Victoire Propriétés"></div>
+    <p>Biens proposés à la vente par Victoire Propriétés, 2 place Baragnon, 13260 Cassis · 06 46 49 53 27 · contact@victoireproprietes.com. SARL IMMO PACAFLO au capital de 2 000 €, SIRET 539 251 116 00031, TVA FR67539251116. Carte professionnelle Transaction CPI 1310 2018 000 030 883 délivrée par la CCI Marseille-Provence, Palais de la Bourse, 9 La Canebière, 13001 Marseille. RCP 61720086. Caisse de garantie 97115664 / 41543943 avec maniement de fonds auprès d’Allianz, 1 cours Michelet, 92076 Paris La Défense, d’un montant de 110 000 €.</p>
+    <p>Barème des honoraires : <a href="https://files.netty.immo/file/company53366ukm/3331/WXQt6/bareme_honoraires_victoire_proprietes_1.pdf" target="_blank" rel="noopener">consulter le barème Victoire Propriétés</a>. Les informations sur les risques auxquels ces biens sont exposés sont disponibles sur <a href="https://www.georisques.gouv.fr" target="_blank" rel="noopener">georisques.gouv.fr</a>.</p>
+    <p>Document non contractuel. Photographies et descriptifs donnés à titre indicatif. PRODIGIO présente ces biens dans le cadre de son partenariat avec Victoire Propriétés, qui en détient les mandats et assure les visites et la transaction.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="main" href="tel:+33662374339">Appeler</a>
+  <a href="https://wa.me/33662374339" id="wa2" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="#contact">Email</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galerie photo">
+  <button class="x" aria-label="Fermer">×</button>
+  <button class="p" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button class="n" aria-label="Photo suivante">›</button>
+  <div class="cap"></div>
+</div>
+
+<script>
+const G={
+  residence:[["res-terrasse-vue","Terrasse de 25 m², vue mer"],["res-terrasse","La terrasse couverte"],["res-vue-cap-canaille","Vue sur le Cap Canaille"],["res-vue-baie","Vue sur la baie de Cassis"],["res-piscine","La piscine de la résidence"],["res-sejour","Séjour de 27 m² ouvert sur la terrasse"],["res-salon","Le salon"],["res-cuisine","Cuisine indépendante équipée"],["res-chambre","Chambre"],["res-plan","Plan de l’appartement"]],
+  port:[["port-vue-fenetre","Vue sur le port et le château"],["port-port","Le port de Cassis"],["port-sejour","Séjour de 32 m², vue mer"],["port-sejour-mer","Coin repas face à la mer"],["port-cuisine","Cuisine aménagée"],["port-salon-haut","Espace salon"],["port-chambre","Chambre"],["port-chambre2","Seconde chambre"],["port-quai","Les quais, au pied de l’immeuble"]],
+  carnoux:[["car-jardin-piscine","Jardin arboré et piscine hors sol"],["car-vue-aerienne","La maison et son terrain de 580 m²"],["car-sejour","Pièce de vie"],["car-salon","Salon avec poêle à pellets"],["car-cuisine","Cuisine équipée"],["car-chambre","Suite parentale"],["car-terrasse","Terrasse couverte"],["car-pergola","Pergola et barbecue"],["car-coin-jardin","Coin détente au jardin"],["car-plan","Plan de l’étage"]]
+};
+const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('.cap');let cur=[],i=0;
+function show(){im.src='/victoireproprietes/img/'+cur[i][0]+'.jpg';im.alt=cur[i][1];cap.textContent=cur[i][1]+'  ·  '+(i+1)+' / '+cur.length}
+document.querySelectorAll('.mosaic').forEach(m=>m.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{cur=G[m.dataset.gal];i=+b.dataset.i;show();lb.classList.add('on');document.body.style.overflow='hidden'})));
+function close(){lb.classList.remove('on');document.body.style.overflow=''}
+lb.querySelector('.x').onclick=close;
+lb.querySelector('.p').onclick=e=>{e.stopPropagation();i=(i-1+cur.length)%cur.length;show()};
+lb.querySelector('.n').onclick=e=>{e.stopPropagation();i=(i+1)%cur.length;show()};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')lb.querySelector('.p').click();if(e.key==='ArrowRight')lb.querySelector('.n').click()});
+
+/* message pré-rempli selon le bien choisi */
+function setBien(b){
+  const msg='Bonjour Guillaume, je viens de la sélection PRODIGIO et je suis intéressé par '+b+'. Pouvez-vous me recontacter ?';
+  ['wa','wa2'].forEach(id=>document.getElementById(id).href='https://wa.me/33662374339?text='+encodeURIComponent(msg));
+  document.getElementById('mail').href='mailto:g.duvivier@victoireproprietes.com?subject='+encodeURIComponent('Sélection PRODIGIO : '+b)+'&body='+encodeURIComponent(msg);
+  document.getElementById('who').textContent='Votre message est prêt pour '+b+'.';
+}
+document.querySelectorAll('[data-bien]').forEach(a=>a.addEventListener('click',()=>setBien(a.dataset.bien)));
+</script>
+</body>
+</html>

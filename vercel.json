@@ -41,6 +41,10 @@
       "destination": "/acheter.html"
     },
     {
+      "source": "/victoireproprietes",
+      "destination": "/victoireproprietes.html"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
