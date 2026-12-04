@@ -526,18 +526,16 @@ lb.querySelector('.nx').onclick=e=>{e.stopPropagation();k=(k+1)%LL.length;draw()
 lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')lb.querySelector('.pv').click();if(e.key==='ArrowRight')lb.querySelector('.nx').click()});
 
-/* WhatsApp et email pré-remplis avec le bien consulté */
-function msg(b){return 'Bonjour Guillaume, je viens de la sélection PRODIGIO et je suis intéressé par '+b+'. Pouvez-vous me recontacter ?'}
+/* WhatsApp : chaque fiche a son propre message ; contact et barre mobile restent généraux */
+const WA='https://wa.me/33662374339?text=';
+function msg(b){return 'Bonjour Guillaume, je viens de la sélection PRODIGIO et j’aimerais en savoir plus sur '+b+'. Pouvez-vous me recontacter ?'}
+const GEN='Bonjour Guillaume, je viens de la sélection PRODIGIO à Cassis et j’aimerais échanger avec vous sur vos biens. Pouvez-vous me recontacter ?';
 document.querySelectorAll('.bien').forEach(s=>{
   const b=s.dataset.bien;
-  s.querySelectorAll('.js-wa').forEach(a=>a.href='https://wa.me/33662374339?text='+encodeURIComponent(msg(b)));
+  s.querySelectorAll('.js-wa').forEach(a=>a.href=WA+encodeURIComponent(msg(b)));
 });
-/* la barre mobile et le bloc contact suivent le bien à l'écran */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const b=e.target.dataset.bien;
-  document.querySelectorAll('.mbar .js-wa,.contact .js-wa').forEach(a=>a.href='https://wa.me/33662374339?text='+encodeURIComponent(msg(b)));
-  document.getElementById('mail').href='mailto:g.duvivier@victoireproprietes.com?subject='+encodeURIComponent('Sélection PRODIGIO : '+b)+'&body='+encodeURIComponent(msg(b));
-}),{rootMargin:'-45% 0px -45% 0px'});
-document.querySelectorAll('.bien').forEach(s=>io.observe(s));
+document.querySelectorAll('.mbar .js-wa,.contact .js-wa').forEach(a=>a.href=WA+encodeURIComponent(GEN));
+document.getElementById('mail').href='mailto:g.duvivier@victoireproprietes.com?subject='+encodeURIComponent('Sélection PRODIGIO à Cassis')+'&body='+encodeURIComponent(GEN);
 </script>
 </body>
 </html>
